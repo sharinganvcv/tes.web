@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SehatKita - Platform edukasi kesehatan interaktif dengan kuis, artikel kesehatan, dan fitur tanya jawab untuk hidup lebih sehat.">
+  <meta name="keywords" content="edukasi kesehatan, kuis kesehatan, cara hidup sehat, tips kesehatan, konsultasi kesehatan">
+  <title>SehatKita - Edukasi Kesehatan Interaktif</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Ambient Background -->
+  <div class="bg-glow-container">
+    <div class="glow-blob glow-blob-1"></div>
+    <div class="glow-blob glow-blob-2"></div>
+    <div class="glow-blob glow-blob-3"></div>
+  </div>
+
+  <!-- ===== HEADER ===== -->
+  <header id="main-header">
+    <div class="nav-container">
+      <a href="#" class="logo" id="logo-btn">
+        <span class="logo-icon">🌿</span>
+        <span>SehatKita</span>
+      </a>
+      <nav class="nav-links" id="desktop-nav">
+        <button class="btn-nav active" id="nav-home" data-screen="landing-screen">🏠 Beranda</button>
+        <button class="btn-nav" id="nav-education" data-screen="education-screen">📚 Edukasi</button>
+        <button class="btn-nav" id="nav-quiz" data-screen="quiz-menu-screen">🧠 Quiz</button>
+        <button class="btn-nav" id="nav-qa" data-screen="qa-screen">💬 Tanya Jawab</button>
+      </nav>
+      <button class="btn-cta" id="nav-cta">Mulai Quiz 🚀</button>
+      <button class="hamburger" id="hamburger-btn" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <!-- Mobile Nav -->
+    <div class="mobile-nav" id="mobile-nav">
+      <button class="btn-mobile-nav" data-screen="landing-screen">🏠 Beranda</button>
+      <button class="btn-mobile-nav" data-screen="education-screen">📚 Edukasi Kesehatan</button>
+      <button class="btn-mobile-nav" data-screen="quiz-menu-screen">🧠 Quiz Kesehatan</button>
+      <button class="btn-mobile-nav" data-screen="qa-screen">💬 Tanya Jawab</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== LANDING SCREEN ===== -->
+    <section id="landing-screen" class="screen active">
+
+      <!-- Hero Section -->
+      <div class="hero-section">
+        <div class="hero-content">
+          <div class="hero-badge">🌟 Platform Edukasi Kesehatan #1</div>
+          <h1 class="hero-title">
+            Bangun <span class="gradient-text">Gaya Hidup Sehat</span><br>
+            Dimulai dari Sini
+          </h1>
+          <p class="hero-subtitle">
+            Pelajari cara menjaga kesehatan tubuh dan pikiran, uji pengetahuanmu lewat quiz interaktif, dan tanyakan apa saja tentang kesehatan kepada asisten kami.
+          </p>
+          <div class="hero-actions">
+            <button class="btn-hero-primary" id="hero-start-quiz">🧠 Mulai Quiz Sekarang</button>
+            <button class="btn-hero-secondary" id="hero-learn-more">📚 Pelajari Lebih Lanjut</button>
+          </div>
+          <!-- Stats mini -->
+          <div class="hero-stats">
+            <div class="hero-stat"><span class="hstat-num">50+</span><span class="hstat-label">Soal Quiz</span></div>
+            <div class="hero-stat-divider"></div>
+            <div class="hero-stat"><span class="hstat-num">20+</span><span class="hstat-label">Artikel Kesehatan</span></div>
+            <div class="hero-stat-divider"></div>
+            <div class="hero-stat"><span class="hstat-num">24/7</span><span class="hstat-label">Tanya Jawab</span></div>
+          </div>
+        </div>
+        <div class="hero-image-wrapper">
+          <div class="hero-image-glow"></div>
+          <img src="hero_health.png" alt="Ilustrasi gaya hidup sehat" class="hero-image" onerror="this.src='';this.style.display='none';document.querySelector('.hero-emoji').style.display='block'">
+          <div class="hero-emoji" style="display:none">🧘‍♀️</div>
+          <!-- Floating cards -->
+          <div class="float-card float-card-1">💪 Rutin Olahraga</div>
+          <div class="float-card float-card-2">🥗 Makan Bergizi</div>
+          <div class="float-card float-card-3">💤 Tidur 8 Jam</div>
+        </div>
+      </div>
+
+      <!-- Why Healthy Section -->
+      <div class="section-label">Mengapa Kesehatan Penting?</div>
+      <div class="why-grid">
+        <div class="why-card glass-panel">
+          <div class="why-icon">🧠</div>
+          <h3>Produktivitas Meningkat</h3>
+          <p>Tubuh dan pikiran sehat meningkatkan fokus, kreativitas, dan kemampuan belajar hingga 30% lebih baik.</p>
+        </div>
+        <div class="why-card glass-panel">
+          <div class="why-icon">❤️</div>
+          <h3>Cegah Penyakit</h3>
+          <p>Gaya hidup sehat secara signifikan menurunkan risiko penyakit kronis seperti diabetes, jantung, dan hipertensi.</p>
+        </div>
+        <div class="why-card glass-panel">
+          <div class="why-icon">😄</div>
+          <h3>Kualitas Hidup</h3>
+          <p>Kesehatan fisik dan mental yang baik membuat kamu lebih bahagia, lebih bersemangat, dan menikmati hidup.</p>
+        </div>
+        <div class="why-card glass-panel">
+          <div class="why-icon">💰</div>
+          <h3>Hemat Biaya</h3>
+          <p>Mencegah jauh lebih murah daripada mengobati. Investasikan waktu dan energi untuk hidup sehat sekarang.</p>
+        </div>
+      </div>
+
+      <!-- How It Works -->
+      <div class="section-label">Cara Kerja SehatKita</div>
+      <div class="steps-row">
+        <div class="step-item glass-panel">
+          <div class="step-number">1</div>
+          <div class="step-icon">📖</div>
+          <h4>Baca Materi</h4>
+          <p>Pelajari artikel kesehatan yang disajikan secara interaktif dan mudah dipahami.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step-item glass-panel">
+          <div class="step-number">2</div>
+          <div class="step-icon">🧠</div>
+          <h4>Kerjakan Quiz</h4>
+          <p>Uji pengetahuanmu dengan soal-soal menarik dan dapatkan penjelasan ilmiahnya.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step-item glass-panel">
+          <div class="step-number">3</div>
+          <div class="step-icon">💬</div>
+          <h4>Tanya Jawab</h4>
+          <p>Ada yang membingungkan? Tanyakan langsung dan dapatkan jawaban seputar kesehatan.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step-item glass-panel">
+          <div class="step-number">4</div>
+          <div class="step-icon">🌟</div>
+          <h4>Lihat Hasil</h4>
+          <p>Pantau progres belajarmu dan dapatkan rekomendasi personal untuk hidup lebih sehat.</p>
+        </div>
+      </div>
+
+      <!-- Topic Preview -->
+      <div class="section-label">Topik Kesehatan</div>
+      <div class="topics-grid">
+        <div class="topic-card nutrition glass-panel" data-goto="education-screen">
+          <span class="topic-emoji">🍎</span>
+          <div class="topic-info">
+            <h3>Nutrisi & Diet</h3>
+            <p>Pola makan seimbang, gizi, dan suplemen</p>
+          </div>
+          <span class="topic-arrow">→</span>
+        </div>
+        <div class="topic-card physical glass-panel" data-goto="education-screen">
+          <span class="topic-emoji">🏃</span>
+          <div class="topic-info">
+            <h3>Aktivitas Fisik</h3>
+            <p>Olahraga, kebugaran, dan kesehatan tulang</p>
+          </div>
+          <span class="topic-arrow">→</span>
+        </div>
+        <div class="topic-card mental glass-panel" data-goto="education-screen">
+          <span class="topic-emoji">🧘</span>
+          <div class="topic-info">
+            <h3>Kesehatan Mental</h3>
+            <p>Manajemen stres, tidur berkualitas, dan meditasi</p>
+          </div>
+          <span class="topic-arrow">→</span>
+        </div>
+        <div class="topic-card hygiene glass-panel" data-goto="education-screen">
+          <span class="topic-emoji">🧼</span>
+          <div class="topic-info">
+            <h3>Kebersihan & Gaya Hidup</h3>
+            <p>Kebersihan diri, sanitasi, dan pencegahan penyakit</p>
+          </div>
+          <span class="topic-arrow">→</span>
+        </div>
+      </div>
+
+      <!-- CTA Banner -->
+      <div class="cta-banner glass-panel">
+        <div class="cta-content">
+          <h2>Siap Menguji Pengetahuan Kesehatanmu?</h2>
+          <p>Mulai quiz gratis sekarang dan temukan seberapa sehat gaya hidupmu!</p>
+          <button class="btn-hero-primary" id="cta-quiz-btn">Mulai Quiz Gratis 🚀</button>
+        </div>
+        <div class="cta-decoration">🏆</div>
+      </div>
+    </section>
+
+    <!-- ===== EDUCATION SCREEN ===== -->
+    <section id="education-screen" class="screen">
+      <div class="page-header">
+        <h1 class="page-title">📚 Pusat Edukasi Kesehatan</h1>
+        <p class="page-subtitle">Temukan panduan praktis dan artikel singkat tentang cara menjaga kesehatan fisik dan mental setiap hari.</p>
+      </div>
+
+      <!-- Tip of the Day -->
+      <div class="daily-tip-card glass-panel">
+        <span class="tip-icon">💡</span>
+        <div class="tip-body">
+          <div class="tip-label">Tips Sehat Hari Ini</div>
+          <div class="tip-text" id="tip-text">Memuat tips kesehatan...</div>
+        </div>
+        <button class="btn-refresh-tip" id="btn-refresh-tip" title="Tips baru">🔄</button>
+      </div>
+
+      <!-- Search & Filter -->
+      <div class="search-filter-row">
+        <div class="search-wrapper">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="search-input" class="search-input" placeholder="Cari topik kesehatan...">
+        </div>
+        <div class="category-filters">
+          <button class="btn-filter active" data-category="all">Semua</button>
+          <button class="btn-filter" data-category="nutrition">🍎 Nutrisi</button>
+          <button class="btn-filter" data-category="physical">🏃 Fisik</button>
+          <button class="btn-filter" data-category="mental">🧘 Mental</button>
+          <button class="btn-filter" data-category="hygiene">🧼 Kebersihan</button>
+        </div>
+      </div>
+
+      <!-- Articles Grid -->
+      <div class="articles-grid" id="articles-list"></div>
+      <div class="empty-state glass-panel" id="articles-empty" style="display:none">
+        <span class="empty-icon">🔍</span>
+        <p>Tidak ada artikel yang sesuai dengan pencarianmu.</p>
+      </div>
+    </section>
+
+    <!-- ===== QUIZ MENU SCREEN ===== -->
+    <section id="quiz-menu-screen" class="screen">
+      <div class="page-header">
+        <h1 class="page-title">🧠 Quiz Kesehatan</h1>
+        <p class="page-subtitle">Pilih kategori dan uji pemahamanmu tentang kesehatan. Setiap soal dilengkapi penjelasan ilmiah!</p>
+      </div>
+
+      <!-- Stats Dashboard -->
+      <div class="stats-grid">
+        <div class="stat-card glass-panel">
+          <span class="stat-icon">🏆</span>
+          <div class="stat-info">
+            <span class="stat-value" id="stat-high-score">0</span>
+            <span class="stat-label">Skor Tertinggi</span>
+          </div>
+        </div>
+        <div class="stat-card glass-panel">
+          <span class="stat-icon">🎮</span>
+          <div class="stat-info">
+            <span class="stat-value" id="stat-total-quizzes">0</span>
+            <span class="stat-label">Quiz Dimainkan</span>
+          </div>
+        </div>
+        <div class="stat-card glass-panel">
+          <span class="stat-icon">📈</span>
+          <div class="stat-info">
+            <span class="stat-value" id="stat-avg-score">0%</span>
+            <span class="stat-label">Rata-rata Skor</span>
+          </div>
+        </div>
+        <div class="stat-card glass-panel">
+          <span class="stat-icon">🎯</span>
+          <div class="stat-info">
+            <span class="stat-value" id="stat-best-category">-</span>
+            <span class="stat-label">Kategori Terlemah</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-label">Pilih Kategori Quiz</div>
+      <div class="category-grid">
+        <div class="category-card nutrition glass-panel" data-category="nutrition">
+          <span class="category-icon">🍎</span>
+          <div class="category-info">
+            <h3>Nutrisi & Diet</h3>
+            <p>Makanan sehat, kalori, serat, lemak jenuh, dan pola makan seimbang.</p>
+            <span class="category-count">10 Soal</span>
+          </div>
+        </div>
+        <div class="category-card physical glass-panel" data-category="physical">
+          <span class="category-icon">🏃</span>
+          <div class="category-info">
+            <h3>Aktivitas Fisik</h3>
+            <p>Olahraga kardio, peregangan otot, kepadatan tulang, dan kebugaran jantung.</p>
+            <span class="category-count">10 Soal</span>
+          </div>
+        </div>
+        <div class="category-card mental glass-panel" data-category="mental">
+          <span class="category-icon">🧘</span>
+          <div class="category-info">
+            <h3>Kesehatan Mental & Tidur</h3>
+            <p>Manajemen stres, ritme sirkadian, melatonin, dan teknik relaksasi.</p>
+            <span class="category-count">10 Soal</span>
+          </div>
+        </div>
+        <div class="category-card hygiene glass-panel" data-category="hygiene">
+          <span class="category-icon">🧼</span>
+          <div class="category-info">
+            <h3>Kebersihan & Gaya Hidup</h3>
+            <p>Pencegahan DBD, kebersihan diri, cuci tangan, dan sanitasi rumah.</p>
+            <span class="category-count">10 Soal</span>
+          </div>
+        </div>
+        <div class="category-card mixed glass-panel" data-category="mixed">
+          <span class="category-icon">⚡</span>
+          <div class="category-info">
+            <h3>Campuran (Semua Topik)</h3>
+            <p>Tantangan dari semua kategori kesehatan - cocok untuk menguji pengetahuan umum.</p>
+            <span class="category-count">15 Soal</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== QUIZ PLAY SCREEN ===== -->
+    <section id="quiz-screen" class="screen">
+      <div class="glass-panel quiz-container">
+        <div class="quiz-header">
+          <div class="quiz-category-badge" id="quiz-category-badge">
+            <span id="quiz-category-icon">🍎</span>
+            <span id="quiz-category-name">Nutrisi</span>
+          </div>
+          <div class="quiz-meta-right">
+            <div class="score-display">⭐ <span id="live-score">0</span></div>
+            <div class="timer-container">
+              <div class="timer-ring">
+                <svg viewBox="0 0 40 40">
+                  <circle cx="20" cy="20" r="16" class="timer-ring-bg"/>
+                  <circle cx="20" cy="20" r="16" class="timer-ring-fill" id="timer-ring-fill"/>
+                </svg>
+                <span class="timer-seconds" id="timer-seconds">20</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="progress-bar-container">
+          <div class="progress-bar-fill" id="quiz-progress-fill"></div>
+          <span class="progress-label" id="progress-label">1 / 5</span>
+        </div>
+
+        <div class="quiz-body">
+          <div class="question-meta" id="question-number-text">Pertanyaan 1 dari 5</div>
+          <h2 class="question-text" id="question-text">Teks pertanyaan akan dimuat di sini...</h2>
+          <div class="options-container" id="options-container"></div>
+
+          <div class="explanation-panel" id="explanation-panel">
+            <div class="explanation-header"><span>🔬</span> Penjelasan Ilmiah</div>
+            <p class="explanation-text" id="explanation-text"></p>
+          </div>
+        </div>
+
+        <div class="quiz-footer">
+          <button class="btn-secondary" id="btn-quit-quiz">✕ Keluar</button>
+          <button class="btn-primary" id="btn-next-question" disabled>Selanjutnya ➡️</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== RESULT SCREEN ===== -->
+    <section id="result-screen" class="screen">
+      <div class="glass-panel results-card">
+        <h1 class="page-title">Hasil Quizmu 🎉</h1>
+
+        <div class="score-circle-wrapper">
+          <svg class="score-svg" viewBox="0 0 160 160">
+            <defs>
+              <linearGradient id="scoreGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#10b981"/>
+                <stop offset="100%" stop-color="#06b6d4"/>
+              </linearGradient>
+            </defs>
+            <circle class="score-bg-circle" cx="80" cy="80" r="70"></circle>
+            <circle id="score-fill-circle" class="score-fill-circle" cx="80" cy="80" r="70"></circle>
+          </svg>
+          <div class="score-text-container">
+            <span id="result-score" class="score-number">0</span>
+            <span class="score-total">/100</span>
+          </div>
+        </div>
+
+        <div class="result-badge" id="result-badge">HEALTH NOVICE</div>
+        <h2 class="result-headline" id="result-headline">Terus Belajar!</h2>
+        <p class="result-meta" id="result-meta">...</p>
+
+        <div class="performance-breakdown">
+          <h3 class="breakdown-title">Analisis Performa per Kategori</h3>
+          <div class="breakdown-row nutrition">
+            <div class="breakdown-info">
+              <span class="breakdown-label">🍎 Nutrisi & Diet</span>
+              <span class="breakdown-value" id="breakdown-val-nutrition">0%</span>
+            </div>
+            <div class="breakdown-bar-bg"><div class="breakdown-bar-fill" id="breakdown-bar-nutrition"></div></div>
+          </div>
+          <div class="breakdown-row physical">
+            <div class="breakdown-info">
+              <span class="breakdown-label">🏃 Aktivitas Fisik</span>
+              <span class="breakdown-value" id="breakdown-val-physical">0%</span>
+            </div>
+            <div class="breakdown-bar-bg"><div class="breakdown-bar-fill" id="breakdown-bar-physical"></div></div>
+          </div>
+          <div class="breakdown-row mental">
+            <div class="breakdown-info">
+              <span class="breakdown-label">🧘 Kesehatan Mental</span>
+              <span class="breakdown-value" id="breakdown-val-mental">0%</span>
+            </div>
+            <div class="breakdown-bar-bg"><div class="breakdown-bar-fill" id="breakdown-bar-mental"></div></div>
+          </div>
+          <div class="breakdown-row hygiene">
+            <div class="breakdown-info">
+              <span class="breakdown-label">🧼 Kebersihan</span>
+              <span class="breakdown-value" id="breakdown-val-hygiene">0%</span>
+            </div>
+            <div class="breakdown-bar-bg"><div class="breakdown-bar-fill" id="breakdown-bar-hygiene"></div></div>
+          </div>
+        </div>
+
+        <div class="recommendation-card">
+          <span class="rec-icon" id="rec-icon">💡</span>
+          <div>
+            <h4 class="rec-title" id="rec-title">Rekomendasi Gaya Hidup</h4>
+            <p class="rec-text" id="result-recommendation">...</p>
+          </div>
+        </div>
+
+        <div class="results-actions">
+          <button class="btn-primary" id="btn-restart-quiz">🔄 Ulangi Quiz</button>
+          <button class="btn-secondary" id="btn-back-to-menu">🧠 Pilih Kategori Lain</button>
+          <button class="btn-secondary" id="btn-go-home">🏠 Beranda</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Q&A SCREEN ===== -->
+    <section id="qa-screen" class="screen">
+      <div class="page-header">
+        <h1 class="page-title">💬 Tanya Jawab Kesehatan</h1>
+        <p class="page-subtitle">Punya pertanyaan tentang kesehatan? Tanyakan di sini dan dapatkan jawaban yang informatif!</p>
+      </div>
+
+      <!-- Quick Questions -->
+      <div class="quick-questions-section glass-panel">
+        <div class="qqs-label">❓ Pertanyaan Populer</div>
+        <div class="quick-questions-grid" id="quick-questions-grid">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+
+      <!-- Chat Interface -->
+      <div class="chat-container glass-panel">
+        <div class="chat-header">
+          <div class="chat-avatar">🌿</div>
+          <div class="chat-header-info">
+            <h3>Asisten SehatKita</h3>
+            <span class="chat-status">● Online — Siap menjawab pertanyaanmu</span>
+          </div>
+        </div>
+
+        <div class="chat-messages" id="chat-messages">
+          <!-- Messages appear here -->
+        </div>
+
+        <div class="chat-input-area">
+          <div class="chat-input-wrapper">
+            <textarea
+              id="chat-input"
+              class="chat-input"
+              placeholder="Ketik pertanyaanmu tentang kesehatan di sini..."
+              rows="1"
+            ></textarea>
+            <button class="btn-send" id="btn-send" title="Kirim pertanyaan">
+              <span>➤</span>
+            </button>
+          </div>
+          <div class="chat-disclaimer">
+            ⚠️ Jawaban bersifat edukatif. Untuk diagnosis medis, konsultasikan dengan dokter profesional.
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-brand">
+        <span class="logo-icon">🌿</span>
+        <span class="footer-brand-name">SehatKita</span>
+        <p>Platform edukasi kesehatan interaktif untuk Indonesia yang lebih sehat.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Fitur</h4>
+          <a href="#" data-goto="education-screen">📚 Edukasi Kesehatan</a>
+          <a href="#" data-goto="quiz-menu-screen">🧠 Quiz Interaktif</a>
+          <a href="#" data-goto="qa-screen">💬 Tanya Jawab</a>
+        </div>
+        <div class="footer-col">
+          <h4>Topik</h4>
+          <span>🍎 Nutrisi & Diet</span>
+          <span>🏃 Aktivitas Fisik</span>
+          <span>🧘 Kesehatan Mental</span>
+          <span>🧼 Kebersihan Diri</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 SehatKita — Platform Edukasi Kesehatan Indonesia. Semua Hak Dilindungi.</p>
+    </div>
+  </footer>
+
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
